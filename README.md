@@ -1,6 +1,6 @@
 # Toby Miller
 
-### Senior DevOps Engineer | Cloud, Security, AI Systems
+### Staff DevOps Engineer | Cloud, Security, AI Systems
 
 Building reliable platforms, secure infrastructure, and AI-native internal tooling.
 
