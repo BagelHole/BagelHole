@@ -34,7 +34,6 @@ Recently, I have been shipping self-hosted LLM infrastructure, multi-agent workf
 ### Featured Projects
 
 - [`OpenCorpo.ai`](https://opencorpo.ai) - AI-driven platform work and automation
-- [`Pagebot.dev`](https://pagebot.dev) - scans production codebases, generates SEO pages, and opens PRs automatically
 - [`Hearth.sh`](https://www.hearth.sh/) - latency-sensitive AI writing assistant with real-time completions
 
 ---
