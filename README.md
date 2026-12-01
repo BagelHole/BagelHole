@@ -31,11 +31,6 @@ Recently, I have been shipping self-hosted LLM infrastructure, multi-agent workf
 - Hardening infrastructure and compliance automation
 - Building low-toil, high-visibility platform operations
 
-### Featured Projects
-
-- [`OpenCorpo.ai`](https://opencorpo.ai) - AI-driven platform work and automation
-- [`Hearth.sh`](https://www.hearth.sh/) - latency-sensitive AI writing assistant with real-time completions
-
 ---
 
 ## Skills
